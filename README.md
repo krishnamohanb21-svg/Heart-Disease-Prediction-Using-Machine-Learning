@@ -63,14 +63,14 @@ Using the correlation matrix, we discover the target to be positively correlated
 There will be a multipage website containing a homepage, a page for the user in which he enters details to predict the presence or absence of heart disease and a page about us. Flask has been used to connect the frontend with trained models of the  backend. Flask is a Python web framework that was created with a philosophy in mind. Armin Ronacher   conceived and developed Flask as an April Fool's Day hoax in 2010. Despite its comedic beginnings, the Flask framework has grown in popularity as a viable alternative to   Django projects' monolithic structure and dependencies.There are some advantages of flask over other frameworks as per requirement of our project. They are,Flask is a Python web framework built for rapid development of small projects, Flask offers a diversified working style while Django offers a Monolithic working  style.
 
 # System Approach
-HARDWARE REQUIREMENT
-The hardware requirements for running this website and model  are:
+# HARDWARE REQUIREMENT
+# The hardware requirements for running this website and model  are:
 ●	RAM – 8.00 GB
 ●	Operating System – Windows 11 
 ●	Processor – Intel(R) Core(TM) i3-1115g4
 ●	Processor speed – 3.00 GHz
-SOFTWARE REQUIREMENTS
-The programming language used to develop this application is Python and the IDE used is Jupyter Notebook. Front end is made using HTML, CSS and is integrated with  flask.
+# SOFTWARE REQUIREMENTS
+# The programming language used to develop this application is Python and the IDE used is Jupyter Notebook. Front end is made using HTML, CSS and is integrated with  flask.
 ●	Programming Language – Python
 ●	Python IDE – Jupyter Notebook
 ●	Python Libraries: Flask
